@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#0b0b0b"/><rect y="2" width="4" height="2" fill="#070707"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .m{font-family:'Courier New',Consolas,monospace}
+    .big{font-size:44px;font-weight:700;fill:#c6ff00}
+    .lab{font-size:13px;fill:#9a9a9a;letter-spacing:1px}
+    .pink{fill:#ff2e88}
+    .dim{fill:#5a5a5a;font-size:12px}
+  </style>
+  <rect width="820" height="430" fill="url(#scan)"/>
+  <rect x="6" y="6" width="808" height="418" fill="none" stroke="#c6ff00" stroke-width="2" stroke-dasharray="14 6 3 6"/>
+
+  <text x="28" y="52" class="m pink" font-size="30" font-weight="700" filter="url(#glow)" transform="rotate(-2 28 52)">THE AUTOMATOR</text>
+  <text x="330" y="50" class="m" font-size="14" fill="#e8e8e8">// machine status. real numbers. pulled from my repos.</text>
+  <line x1="28" y1="70" x2="792" y2="70" stroke="#2a2a2a" stroke-width="2"/>
+
+  <g class="m" filter="url(#glow)">
+    <text x="28"  y="130" class="big">1,816</text><text x="28"  y="152" class="lab">SUBAGENTS SPAWNED (3 WKS)</text>
+    <text x="300" y="130" class="big">471k</text> <text x="300" y="152" class="lab">LINES OF CODE SHIPPED</text>
+    <text x="560" y="130" class="big">2,441</text><text x="560" y="152" class="lab">TESTS WRITTEN</text>
+
+    <text x="28"  y="222" class="big">1,628</text><text x="28"  y="244" class="lab">SCRIPTS IN THE PILE</text>
+    <text x="300" y="222" class="big">1,626</text><text x="300" y="244" class="lab">COMMITS</text>
+    <text x="560" y="222" class="big">355</text>  <text x="560" y="244" class="lab">CLAUDE CODE SESSIONS (3 WKS)</text>
+
+    <text x="28"  y="314" class="big">23</text>   <text x="28"  y="336" class="lab">AGENTS ON A CRON</text>
+    <text x="300" y="314" class="big">31</text>   <text x="300" y="336" class="lab">REPOS (MOSTLY PRIVATE)</text>
+    <text x="560" y="314" class="big">26</text>   <text x="560" y="336" class="lab">RULES THE BOTS OBEY</text>
+  </g>
+
+  <line x1="28" y1="368" x2="792" y2="368" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="28" y="396" class="m" font-size="14" fill="#e8e8e8">&gt; if i do it twice a bot does it the third time<tspan fill="#c6ff00">_</tspan></text>
+  <text x="792" y="396" class="m dim" text-anchor="end">last updated 2026-12-09</text>
+</svg>
