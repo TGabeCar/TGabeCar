@@ -21,41 +21,41 @@
 
   <g class="m" filter="url(#glow)">
     <!-- the brain -->
-    <text x="28" y="100" class="sec">/// THE BRAIN (LAST 19 DAYS)</text>
-    <line x1="300" y1="96" x2="872" y2="96" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="146" class="big">11.2B</text> <text x="28"  y="166" class="lab">TOKENS CHEWED</text>
-    <text x="248" y="146" class="big">61,654</text><text x="248" y="166" class="lab">TOOL CALLS</text>
-    <text x="468" y="146" class="big">49,467</text><text x="468" y="166" class="lab">MODEL REPLIES</text>
-    <text x="688" y="146" class="big">1,816</text> <text x="688" y="166" class="lab">SUBAGENTS SPAWNED</text>
+    <text x="28" y="100" class="sec">/// THE BRAIN (ALL TIME, SINCE JAN 2026)</text>
+    <line x1="440" y1="96" x2="872" y2="96" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="28"  y="146" class="big">266k</text> <text x="28"  y="166" class="lab">AI REPLIES</text>
+    <text x="248" y="146" class="big">199k</text><text x="248" y="166" class="lab">TOOL CALLS</text>
+    <text x="468" y="146" class="big">11.2B</text><text x="468" y="166" class="lab">CLAUDE TOKENS (SINCE NOV)</text>
+    <text x="688" y="146" class="big">3,240</text> <text x="688" y="166" class="lab">AGENT SESSIONS</text>
 
     <!-- the bots -->
     <text x="28" y="218" class="sec">/// THE BOTS</text>
     <line x1="160" y1="214" x2="872" y2="214" stroke="#2a2a2a" stroke-width="2"/>
     <text x="28"  y="264" class="big">48</text>    <text x="28"  y="284" class="lab">BOTS ON A SCHEDULE</text>
-    <text x="248" y="264" class="big">2,133</text> <text x="248" y="284" class="lab">RULES THEY OBEY</text>
-    <text x="468" y="264" class="big">149</text>   <text x="468" y="284" class="lab">INSTRUCTION FILES</text>
-    <text x="688" y="264" class="big">76</text>    <text x="688" y="284" class="lab">SKILLS + COMMANDS</text>
+    <text x="248" y="264" class="big">6,340</text> <text x="248" y="284" class="lab">RULES THEY OBEY</text>
+    <text x="468" y="264" class="big">310</text>   <text x="468" y="284" class="lab">INSTRUCTION FILES</text>
+    <text x="688" y="264" class="big">186</text>   <text x="688" y="284" class="lab">SKILLS LOADED</text>
 
     <!-- the code -->
     <text x="28" y="336" class="sec">/// THE CODE</text>
     <line x1="160" y1="332" x2="872" y2="332" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="382" class="big">471k</text>  <text x="28"  y="402" class="lab">LINES OF CODE SHIPPED</text>
-    <text x="248" y="382" class="big">2,441</text> <text x="248" y="402" class="lab">TESTS WRITTEN</text>
-    <text x="468" y="382" class="big">1,628</text> <text x="468" y="402" class="lab">SCRIPTS</text>
-    <text x="688" y="382" class="big">15,511</text><text x="688" y="402" class="lab">FILES TRACKED</text>
+    <text x="28"  y="382" class="big">1.68M</text> <text x="28"  y="402" class="lab">LINES OF CODE IN THE STACK</text>
+    <text x="248" y="382" class="big">633k</text>  <text x="248" y="402" class="lab">LINES I WROTE</text>
+    <text x="468" y="382" class="big">14,173</text><text x="468" y="402" class="lab">TESTS</text>
+    <text x="688" y="382" class="big">2,934</text> <text x="688" y="402" class="lab">SCRIPTS</text>
 
     <!-- the trail -->
     <text x="28" y="454" class="sec">/// THE PAPER TRAIL</text>
     <line x1="220" y1="450" x2="872" y2="450" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="500" class="big">3,024</text> <text x="28"  y="520" class="lab">GITHUB CONTRIBUTIONS '26</text>
-    <text x="248" y="500" class="big">1,626</text> <text x="248" y="520" class="lab">COMMITS</text>
-    <text x="468" y="500" class="big">371k</text>  <text x="468" y="520" class="lab">LINES OF DOCS</text>
-    <text x="688" y="500" class="big">43</text>    <text x="688" y="520" class="lab">REPOS (24 PRIVATE)</text>
+    <text x="28"  y="500" class="big">3,063</text> <text x="28"  y="520" class="lab">GITHUB CONTRIBUTIONS</text>
+    <text x="248" y="500" class="big">1,830</text> <text x="248" y="520" class="lab">COMMITS</text>
+    <text x="468" y="500" class="big">596k</text>  <text x="468" y="520" class="lab">LINES OF DOCS</text>
+    <text x="688" y="500" class="big">52</text>    <text x="688" y="520" class="lab">PROJECTS</text>
   </g>
 
   <!-- model mix bar -->
-  <text x="28" y="572" class="m sec">/// WHO DOES THE WORK</text>
-  <line x1="240" y1="568" x2="872" y2="568" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="28" y="572" class="m sec">/// WHO DOES THE WORK (CLAUDE)</text>
+  <line x1="330" y1="568" x2="872" y2="568" stroke="#2a2a2a" stroke-width="2"/>
   <rect x="28"  y="588" width="634" height="22" fill="#c6ff00"/>
   <rect x="662" y="588" width="139" height="22" fill="#ff2e88"/>
   <rect x="801" y="588" width="71"  height="22" fill="#00e5ff"/>
