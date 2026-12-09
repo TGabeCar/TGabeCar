@@ -39,7 +39,7 @@
     <!-- the code -->
     <text x="28" y="336" class="sec">/// THE CODE</text>
     <line x1="160" y1="332" x2="872" y2="332" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="382" class="big">1.68M</text> <text x="28"  y="402" class="lab">LINES OF CODE IN THE STACK</text>
+    <text x="28"  y="382" class="big">1.68M</text> <text x="28"  y="402" class="lab">CODE LINES IN THE STACK</text>
     <text x="248" y="382" class="big">633k</text>  <text x="248" y="402" class="lab">LINES I WROTE</text>
     <text x="468" y="382" class="big">14,173</text><text x="468" y="402" class="lab">TESTS</text>
     <text x="688" y="382" class="big">2,934</text> <text x="688" y="402" class="lab">SCRIPTS</text>
