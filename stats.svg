@@ -1,39 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720">
   <defs>
     <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="2" fill="#0b0b0b"/><rect y="2" width="4" height="2" fill="#070707"/>
     </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <style>
     .m{font-family:'Courier New',Consolas,monospace}
-    .big{font-size:44px;font-weight:700;fill:#c6ff00}
-    .lab{font-size:13px;fill:#9a9a9a;letter-spacing:1px}
-    .pink{fill:#ff2e88}
+    .big{font-size:38px;font-weight:700;fill:#c6ff00}
+    .lab{font-size:12px;fill:#9a9a9a;letter-spacing:1px}
+    .sec{font-size:13px;font-weight:700;fill:#ff2e88;letter-spacing:3px}
     .dim{fill:#5a5a5a;font-size:12px}
   </style>
-  <rect width="820" height="430" fill="url(#scan)"/>
-  <rect x="6" y="6" width="808" height="418" fill="none" stroke="#c6ff00" stroke-width="2" stroke-dasharray="14 6 3 6"/>
+  <rect width="900" height="720" fill="url(#scan)"/>
+  <rect x="6" y="6" width="888" height="708" fill="none" stroke="#c6ff00" stroke-width="2" stroke-dasharray="14 6 3 6"/>
 
-  <text x="28" y="52" class="m pink" font-size="30" font-weight="700" filter="url(#glow)" transform="rotate(-2 28 52)">THE AUTOMATOR</text>
-  <text x="330" y="50" class="m" font-size="14" fill="#e8e8e8">// machine status. real numbers. pulled from my repos.</text>
-  <line x1="28" y1="70" x2="792" y2="70" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="28" y="54" class="m" font-size="34" font-weight="700" fill="#ff2e88" filter="url(#glow)" transform="rotate(-2 28 54)">THE AUTOMATOR</text>
+  <text x="872" y="40" class="m" font-size="13" fill="#e8e8e8" text-anchor="end">// machine status. real numbers.</text>
+  <text x="872" y="58" class="m dim" text-anchor="end">pulled straight from my repos + logs</text>
 
   <g class="m" filter="url(#glow)">
-    <text x="28"  y="130" class="big">1,816</text><text x="28"  y="152" class="lab">SUBAGENTS SPAWNED (3 WKS)</text>
-    <text x="300" y="130" class="big">471k</text> <text x="300" y="152" class="lab">LINES OF CODE SHIPPED</text>
-    <text x="560" y="130" class="big">2,441</text><text x="560" y="152" class="lab">TESTS WRITTEN</text>
+    <!-- the brain -->
+    <text x="28" y="100" class="sec">/// THE BRAIN (LAST 19 DAYS)</text>
+    <line x1="300" y1="96" x2="872" y2="96" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="28"  y="146" class="big">11.2B</text> <text x="28"  y="166" class="lab">TOKENS CHEWED</text>
+    <text x="248" y="146" class="big">61,654</text><text x="248" y="166" class="lab">TOOL CALLS</text>
+    <text x="468" y="146" class="big">49,467</text><text x="468" y="166" class="lab">MODEL REPLIES</text>
+    <text x="688" y="146" class="big">1,816</text> <text x="688" y="166" class="lab">SUBAGENTS SPAWNED</text>
 
-    <text x="28"  y="222" class="big">1,628</text><text x="28"  y="244" class="lab">SCRIPTS IN THE PILE</text>
-    <text x="300" y="222" class="big">1,626</text><text x="300" y="244" class="lab">COMMITS</text>
-    <text x="560" y="222" class="big">355</text>  <text x="560" y="244" class="lab">CLAUDE CODE SESSIONS (3 WKS)</text>
+    <!-- the bots -->
+    <text x="28" y="218" class="sec">/// THE BOTS</text>
+    <line x1="160" y1="214" x2="872" y2="214" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="28"  y="264" class="big">48</text>    <text x="28"  y="284" class="lab">BOTS ON A SCHEDULE</text>
+    <text x="248" y="264" class="big">2,133</text> <text x="248" y="284" class="lab">RULES THEY OBEY</text>
+    <text x="468" y="264" class="big">149</text>   <text x="468" y="284" class="lab">INSTRUCTION FILES</text>
+    <text x="688" y="264" class="big">76</text>    <text x="688" y="284" class="lab">SKILLS + COMMANDS</text>
 
-    <text x="28"  y="314" class="big">23</text>   <text x="28"  y="336" class="lab">AGENTS ON A CRON</text>
-    <text x="300" y="314" class="big">31</text>   <text x="300" y="336" class="lab">REPOS (MOSTLY PRIVATE)</text>
-    <text x="560" y="314" class="big">26</text>   <text x="560" y="336" class="lab">RULES THE BOTS OBEY</text>
+    <!-- the code -->
+    <text x="28" y="336" class="sec">/// THE CODE</text>
+    <line x1="160" y1="332" x2="872" y2="332" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="28"  y="382" class="big">471k</text>  <text x="28"  y="402" class="lab">LINES OF CODE SHIPPED</text>
+    <text x="248" y="382" class="big">2,441</text> <text x="248" y="402" class="lab">TESTS WRITTEN</text>
+    <text x="468" y="382" class="big">1,628</text> <text x="468" y="402" class="lab">SCRIPTS</text>
+    <text x="688" y="382" class="big">15,511</text><text x="688" y="402" class="lab">FILES TRACKED</text>
+
+    <!-- the trail -->
+    <text x="28" y="454" class="sec">/// THE PAPER TRAIL</text>
+    <line x1="220" y1="450" x2="872" y2="450" stroke="#2a2a2a" stroke-width="2"/>
+    <text x="28"  y="500" class="big">3,024</text> <text x="28"  y="520" class="lab">GITHUB CONTRIBUTIONS '26</text>
+    <text x="248" y="500" class="big">1,626</text> <text x="248" y="520" class="lab">COMMITS</text>
+    <text x="468" y="500" class="big">371k</text>  <text x="468" y="520" class="lab">LINES OF DOCS</text>
+    <text x="688" y="500" class="big">43</text>    <text x="688" y="520" class="lab">REPOS (24 PRIVATE)</text>
   </g>
 
-  <line x1="28" y1="368" x2="792" y2="368" stroke="#2a2a2a" stroke-width="2"/>
-  <text x="28" y="396" class="m" font-size="14" fill="#e8e8e8">&gt; if i do it twice a bot does it the third time<tspan fill="#c6ff00">_</tspan></text>
-  <text x="792" y="396" class="m dim" text-anchor="end">last updated 2026-12-09</text>
+  <!-- model mix bar -->
+  <text x="28" y="572" class="m sec">/// WHO DOES THE WORK</text>
+  <line x1="240" y1="568" x2="872" y2="568" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="28"  y="588" width="634" height="22" fill="#c6ff00"/>
+  <rect x="662" y="588" width="139" height="22" fill="#ff2e88"/>
+  <rect x="801" y="588" width="71"  height="22" fill="#00e5ff"/>
+  <text x="36"  y="604" class="m" font-size="12" font-weight="700" fill="#0b0b0b">OPUS 75% - PLANS, JUDGES</text>
+  <text x="668" y="604" class="m" font-size="12" font-weight="700" fill="#0b0b0b">SONNET 16%</text>
+  <text x="805" y="604" class="m" font-size="11" font-weight="700" fill="#0b0b0b">FABLE 9%</text>
+
+  <line x1="28" y1="644" x2="872" y2="644" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="28" y="680" class="m" font-size="14" fill="#e8e8e8">&gt; if i do it twice a bot does it the third time<tspan fill="#c6ff00">_</tspan></text>
+  <text x="872" y="680" class="m dim" text-anchor="end">last updated 2026-12-09</text>
 </svg>

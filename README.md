@@ -4,9 +4,9 @@
 the automator. computer rat. builds bots that do my job so i can build more bots.
 ```
 
-my workday runs itself now. 23 agents on a cron. they read the mail at 7am, work the tickets all day, write the reports, then ping me for a yes or a no. that's my job now. yes. no. yes.
+my workday runs itself now. 48 bots on a schedule. they read the mail at 7am, work the tickets all day, write the reports, then ping me for a yes or a no. that's my job now. yes. no. yes.
 
-bots screw up. every time they do i write a rule. 26 rules deep. hooks on every tool call so nothing touches a key or sends a message without me.
+bots screw up. every time they do i write a rule. 2,133 rules deep. hooks on every tool call so nothing touches a key or sends a message without me.
 
 claude writes most of the code. i point it at stuff and catch it lying.
 
