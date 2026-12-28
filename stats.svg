@@ -1,69 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="720" viewBox="0 0 900 720">
-  <defs>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#0b0b0b"/><rect y="2" width="4" height="2" fill="#070707"/>
-    </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <style>
-    .m{font-family:'Courier New',Consolas,monospace}
-    .big{font-size:38px;font-weight:700;fill:#c6ff00}
-    .lab{font-size:12px;fill:#9a9a9a;letter-spacing:1px}
-    .sec{font-size:13px;font-weight:700;fill:#ff2e88;letter-spacing:3px}
-    .dim{fill:#5a5a5a;font-size:12px}
-  </style>
-  <rect width="900" height="720" fill="url(#scan)"/>
-  <rect x="6" y="6" width="888" height="708" fill="none" stroke="#c6ff00" stroke-width="2" stroke-dasharray="14 6 3 6"/>
-
-  <text x="28" y="54" class="m" font-size="34" font-weight="700" fill="#ff2e88" filter="url(#glow)" transform="rotate(-2 28 54)">THE AUTOMATOR</text>
-  <text x="872" y="40" class="m" font-size="13" fill="#e8e8e8" text-anchor="end">// machine status. real numbers.</text>
-  <text x="872" y="58" class="m dim" text-anchor="end">pulled straight from my repos + logs</text>
-
-  <g class="m" filter="url(#glow)">
-    <!-- the brain -->
-    <text x="28" y="100" class="sec">/// THE BRAIN (ALL TIME, SINCE JAN 2026)</text>
-    <line x1="440" y1="96" x2="872" y2="96" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="146" class="big">266k</text> <text x="28"  y="166" class="lab">AI REPLIES</text>
-    <text x="248" y="146" class="big">199k</text><text x="248" y="166" class="lab">TOOL CALLS</text>
-    <text x="468" y="146" class="big">11.2B</text><text x="468" y="166" class="lab">CLAUDE TOKENS (SINCE NOV)</text>
-    <text x="688" y="146" class="big">3,240</text> <text x="688" y="166" class="lab">AGENT SESSIONS</text>
-
-    <!-- the bots -->
-    <text x="28" y="218" class="sec">/// THE BOTS</text>
-    <line x1="160" y1="214" x2="872" y2="214" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="264" class="big">48</text>    <text x="28"  y="284" class="lab">BOTS ON A SCHEDULE</text>
-    <text x="248" y="264" class="big">6,340</text> <text x="248" y="284" class="lab">RULES THEY OBEY</text>
-    <text x="468" y="264" class="big">310</text>   <text x="468" y="284" class="lab">INSTRUCTION FILES</text>
-    <text x="688" y="264" class="big">186</text>   <text x="688" y="284" class="lab">SKILLS LOADED</text>
-
-    <!-- the code -->
-    <text x="28" y="336" class="sec">/// THE CODE</text>
-    <line x1="160" y1="332" x2="872" y2="332" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="382" class="big">1.68M</text> <text x="28"  y="402" class="lab">CODE LINES IN THE STACK</text>
-    <text x="248" y="382" class="big">633k</text>  <text x="248" y="402" class="lab">LINES I WROTE</text>
-    <text x="468" y="382" class="big">14,173</text><text x="468" y="402" class="lab">TESTS</text>
-    <text x="688" y="382" class="big">2,934</text> <text x="688" y="402" class="lab">SCRIPTS</text>
-
-    <!-- the trail -->
-    <text x="28" y="454" class="sec">/// THE PAPER TRAIL</text>
-    <line x1="220" y1="450" x2="872" y2="450" stroke="#2a2a2a" stroke-width="2"/>
-    <text x="28"  y="500" class="big">3,063</text> <text x="28"  y="520" class="lab">GITHUB CONTRIBUTIONS</text>
-    <text x="248" y="500" class="big">1,830</text> <text x="248" y="520" class="lab">COMMITS</text>
-    <text x="468" y="500" class="big">596k</text>  <text x="468" y="520" class="lab">LINES OF DOCS</text>
-    <text x="688" y="500" class="big">52</text>    <text x="688" y="520" class="lab">PROJECTS</text>
-  </g>
-
-  <!-- model mix bar -->
-  <text x="28" y="572" class="m sec">/// WHO DOES THE WORK (CLAUDE)</text>
-  <line x1="330" y1="568" x2="872" y2="568" stroke="#2a2a2a" stroke-width="2"/>
-  <rect x="28"  y="588" width="634" height="22" fill="#c6ff00"/>
-  <rect x="662" y="588" width="139" height="22" fill="#ff2e88"/>
-  <rect x="801" y="588" width="71"  height="22" fill="#00e5ff"/>
-  <text x="36"  y="604" class="m" font-size="12" font-weight="700" fill="#0b0b0b">OPUS 75% - PLANS, JUDGES</text>
-  <text x="668" y="604" class="m" font-size="12" font-weight="700" fill="#0b0b0b">SONNET 16%</text>
-  <text x="805" y="604" class="m" font-size="11" font-weight="700" fill="#0b0b0b">FABLE 9%</text>
-
-  <line x1="28" y1="644" x2="872" y2="644" stroke="#2a2a2a" stroke-width="2"/>
-  <text x="28" y="680" class="m" font-size="14" fill="#e8e8e8">&gt; if i do it twice a bot does it the third time<tspan fill="#c6ff00">_</tspan></text>
-  <text x="872" y="680" class="m dim" text-anchor="end">last updated 2026-12-09</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780">
+<defs>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#0b0b0b"/><rect y="2" width="4" height="2" fill="#070707"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.m{font-family:'Courier New',Consolas,monospace}
+.big{font-size:38px;font-weight:700;fill:#c6ff00}
+.lab{font-size:12px;fill:#9a9a9a;letter-spacing:1px}
+.sec{font-size:13px;font-weight:700;fill:#ff2e88;letter-spacing:3px}
+</style>
+<rect width="900" height="780" fill="url(#scan)"/>
+<rect x="6" y="6" width="888" height="768" fill="none" stroke="#c6ff00" stroke-width="2" stroke-dasharray="14 6 3 6"/>
+<text x="28" y="54" class="m" font-size="34" font-weight="700" fill="#ff2e88" filter="url(#glow)" transform="rotate(-2 28 54)">AI STATS</text>
+<text x="872" y="46" class="m" font-size="12" fill="#8a8a8a" text-anchor="end">last updated 2026-12-28</text>
+<g class="m" filter="url(#glow)">
+<text x="28" y="100" class="sec">/// ALL THE AI (SINCE JAN 2026)</text><line x1="389" y1="96" x2="872" y2="96" stroke="#2a2a2a" stroke-width="2"/>
+<text x="28" y="146" class="big">322k</text><text x="28" y="166" class="lab">AI REPLIES</text>
+<text x="248" y="146" class="big">276k</text><text x="248" y="166" class="lab">TOOL CALLS</text>
+<text x="468" y="146" class="big">6,789</text><text x="468" y="166" class="lab">AGENT SESSIONS</text>
+<text x="688" y="146" class="big">28</text><text x="688" y="166" class="lab">AI MODELS</text>
+<text x="28" y="212" class="big">21.6B</text><text x="28" y="232" class="lab">CLAUDE TOKENS (SINCE NOV)</text>
+<text x="248" y="212" class="big">1,071</text><text x="248" y="232" class="lab">CURSOR CHATS</text>
+<text x="468" y="212" class="big">9</text><text x="468" y="232" class="lab">AI LABS</text>
+<text x="688" y="212" class="big">7</text><text x="688" y="232" class="lab">LOCAL MODELS PULLED</text>
+<text x="28" y="284" class="sec">/// WHO ANSWERED</text><line x1="225" y1="280" x2="872" y2="280" stroke="#2a2a2a" stroke-width="2"/>
+<rect x="28.0" y="300" width="325.5" height="24" fill="#c6ff00"/>
+<rect x="353.5" y="300" width="286.0" height="24" fill="#ff2e88"/>
+<rect x="639.5" y="300" width="192.7" height="24" fill="#00e5ff"/>
+<rect x="832.2" y="300" width="21.1" height="24" fill="#ffb300"/>
+<rect x="853.3" y="300" width="18.7" height="24" fill="#b388ff"/>
+<rect x="28" y="338" width="11" height="11" fill="#c6ff00"/><text x="45" y="348" font-size="13" fill="#e8e8e8">CURSOR COMPOSER 124k</text>
+<rect x="225.0" y="338" width="11" height="11" fill="#ff2e88"/><text x="242.0" y="348" font-size="13" fill="#e8e8e8">CLAUDE 109k</text>
+<rect x="351.8" y="338" width="11" height="11" fill="#00e5ff"/><text x="368.8" y="348" font-size="13" fill="#e8e8e8">GROK 73k</text>
+<rect x="455.20000000000005" y="338" width="11" height="11" fill="#ffb300"/><text x="472.20000000000005" y="348" font-size="13" fill="#e8e8e8">CURSOR AUTO 8k</text>
+<rect x="605.4000000000001" y="338" width="11" height="11" fill="#b388ff"/><text x="622.4000000000001" y="348" font-size="13" fill="#e8e8e8">GPT 7k</text>
+<text x="28" y="376" font-size="13" fill="#9a9a9a">also: chatgpt, gemini, perplexity, openclaw, ollama (llama, qwen, deepseek, glm)</text>
+<text x="28" y="424" class="sec">/// THE BOTS</text><line x1="182" y1="420" x2="872" y2="420" stroke="#2a2a2a" stroke-width="2"/>
+<text x="28" y="470" class="big">39</text><text x="28" y="490" class="lab">JOBS ON A SCHEDULE</text>
+<text x="248" y="470" class="big">7,561</text><text x="248" y="490" class="lab">RULES THEY OBEY</text>
+<text x="468" y="470" class="big">315</text><text x="468" y="490" class="lab">INSTRUCTION FILES</text>
+<text x="688" y="470" class="big">230</text><text x="688" y="490" class="lab">SKILLS LOADED</text>
+<text x="28" y="542" class="sec">/// THE CODE</text><line x1="182" y1="538" x2="872" y2="538" stroke="#2a2a2a" stroke-width="2"/>
+<text x="28" y="588" class="big">1.71M</text><text x="28" y="608" class="lab">CODE LINES IN THE STACK</text>
+<text x="248" y="588" class="big">671k</text><text x="248" y="608" class="lab">LINES IN MY OWN PROJECTS</text>
+<text x="468" y="588" class="big">15,371</text><text x="468" y="608" class="lab">TESTS</text>
+<text x="688" y="588" class="big">3,084</text><text x="688" y="608" class="lab">SCRIPTS</text>
+<text x="28" y="660" class="sec">/// THE PAPER TRAIL</text><line x1="258" y1="656" x2="872" y2="656" stroke="#2a2a2a" stroke-width="2"/>
+<text x="28" y="706" class="big">4,240</text><text x="28" y="726" class="lab">GITHUB CONTRIBUTIONS</text>
+<text x="248" y="706" class="big">2,822</text><text x="248" y="726" class="lab">COMMITS</text>
+<text x="468" y="706" class="big">681k</text><text x="468" y="726" class="lab">LINES OF DOCS</text>
+<text x="688" y="706" class="big">44</text><text x="688" y="726" class="lab">GITHUB REPOS</text>
+</g>
 </svg>
