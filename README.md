@@ -20,6 +20,15 @@ IT and systems operations, AI, automation and data. People bring me the problems
 
 **Got every report to agree on one number.** Several reports gave different answers to "how many customers did we lose?" Some counted the day a person clicked cancel instead of the day they left, and plan changes were counted as new customers. Now there's one definition, and the report fails its own check if an old one sneaks back in.
 
+### How I got here
+
+- **First job, McDonald's:** the youngest manager there, and the fastest promoted.
+- **uBreakiFix:** hardware repair.
+- **Computer science degree (associate), 2021.**
+- **Barcom, 2023 to 2025:** started in IT support and was a software engineer six months later. Cut support tickets by more than half on one project by fixing how the printers and RFID readers talked to the software. Built inventory apps used across 10+ manufacturing plants, made slow databases more than twice as fast, and led a move of old systems to Azure with no downtime.
+- **On the side:** control software for a prototype electric rail vehicle. The simulations caught three safety problems before anything was built for real.
+- **Since January 2026:** the website, sign-in, billing, reporting and AI for an online membership business.
+
 ### Public tools
 
 Most of my work runs inside a business, so most of my repos are private. These aren't:
